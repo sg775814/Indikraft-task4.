@@ -1,0 +1,94 @@
+<!DOCTYPE html>  <html lang="en">  
+<head>  
+  <meta charset="UTF-8" />  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />  
+  <title>Shopping Site</title>  
+  <script src="https://cdn.tailwindcss.com"></script>  
+</head>  
+<body class="bg-gray-50 text-gray-900">    <!-- 🟢 Header section (site ka upar ka hissa jisme logo aur menu hoga) -->    <header class="bg-white shadow-md">  
+    <div class="container mx-auto flex items-center justify-between px-4 py-3">  <!-- Logo -->  
+  <h1 class="text-xl font-bold text-blue-600">KASHI SHOP</h1>  
+    
+  <!-- Navigation menu (sirf medium aur usse bade screen par visible hoga) -->  
+  <nav class="hidden md:flex gap-6">  
+    <a href="#" class="hover:text-blue-600">Home</a>  
+    <a href="#" class="hover:text-blue-600">Shop</a>  
+    <a href="#" class="hover:text-blue-600">About</a>  
+    <a href="#" class="hover:text-blue-600">Contact</a>  
+  </nav>  
+    
+  <!-- Mobile menu button (chhote devices par menu toggle karne ke liye) -->  
+  <button class="md:hidden text-gray-600 focus:outline-none">  
+    ☰  
+  </button>  
+</div>
+
+  </header>    <!-- 🟢 Hero section (badi sale ka banner) -->    <section class="bg-blue-100 py-12 text-center">  
+    <h2 class="text-3xl md:text-4xl font-bold mb-4">Big Sale is Live!</h2>  
+    <p class="text-lg mb-6">Up to 50% off on selected items</p>  
+    <a href="#" class="bg-yellow-600 text-white px-6 py-3 rounded-lg hover:bg-yellow-700">Shop Now</a>  
+  </section>    <!-- 🟢 Products section -->    <section class="container mx-auto px-4 py-12">  
+    <h3 class="text-2xl font-semibold mb-6 text-center">Featured Products</h3>  <!-- Responsive grid: mobile me 1 col, small tablets me 2, laptops me 3, large screen me 4 -->  
+<div class="grid gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">  
+    
+  <!-- 🔵 Product Card (1 item) -->  
+  <div class="bg-white p-4 rounded-lg shadow hover:shadow-lg transition">  
+    <img src="https://up.yimg.com/ib/th/id/OIP.qxK6VKlDhneLCCXZQ-AxjwHaFb?pid=Api&rs=1&c=1&qlt=95&w=143&h=104" alt="Product 1" class="w-full h-48 object-cover rounded">  
+    <h4 class="mt-4 text-lg font-semibold">Laptop</h4>  
+    <p class="text-gray-600">₹60000</p>  
+    <button class="mt-2 w-full bg-yellow-600 text-white py-2 rounded hover:bg-yellow-700">Buy</button>  
+  </div>  
+
+  <!-- Dusre products -->  
+  <div class="bg-white p-4 rounded-lg shadow hover:shadow-lg transition">  
+    <img src="https://up.yimg.com/ib/th/id/OIP.nvA3hg3Qy_El_2fuzZVEKgHaC3?pid=Api&rs=1&c=1&qlt=95&w=265&h=102" alt="Product 2" class="w-full h-48 object-cover rounded">  
+    <h4 class="mt-4 text-lg font-semibold">Shirt & Pant</h4>  
+    <p class="text-gray-600">₹2500</p>  
+    <button class="mt-2 w-full bg-yellow-600 text-white py-2 rounded hover:bg-yellow-700">Buy</button>  
+  </div>  
+
+  <div class="bg-white p-4 rounded-lg shadow hover:shadow-lg transition">  
+    <img src="https://www.jiomart.com/images/product/original/rvyoe2jeib/dexture-air-jordan-style-trendy-sneakers-for-men-blue-product-images-rvyoe2jeib-0-202305311015.jpg?im=Resize=(500,630)" alt="Product 3" class="w-full h-48 object-cover rounded">  
+    <h4 class="mt-4 text-lg font-semibold">Shoes</h4>  
+    <p class="text-gray-600">₹3000</p>  
+    <button class="mt-2 w-full bg-yellow-600 text-white py-2 rounded hover:bg-yellow-700">Buy</button>  
+  </div>  
+
+  <div class="bg-white p-4 rounded-lg shadow hover:shadow-lg transition">  
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROLuVOVcuu6idDQjI6m2lLZ9GbUSrdGx1wMw&s" alt="Product 4" class="w-full h-48 object-cover rounded">  
+    <h4 class="mt-4 text-lg font-semibold">T-Shirt</h4>  
+    <p class="text-gray-600">₹449</p>  
+    <button class="mt-2 w-full bg-yellow-600 text-white py-2 rounded hover:bg-yellow-700">Buy</button>  
+  </div>  
+
+      <!-- 🔵 Product Card (1 item) -->  
+  <div class="bg-white p-4 rounded-lg shadow hover:shadow-lg transition">  
+    <img src="https://mokobara.com/cdn/shop/files/The-Cheddar-Backpack_JB-1.jpg?v=1739271728&width=2048" alt="Product 5" class="w-full h-48 object-cover rounded">  
+    <h4 class="mt-4 text-lg font-semibold">Bag</h4>  
+    <p class="text-gray-600">₹1499</p>  
+    <button class="mt-2 w-full bg-yellow-600 text-white py-2 rounded hover:bg-yellow-700">Buy</button>  
+  </div>
+  <div class="bg-white p-4 rounded-lg shadow hover:shadow-lg transition">  
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTunWespvpaMg0xgVl1re8ripkZg0pt5u8KbQ&s" alt="Product 6" class="w-full h-48 object-cover rounded">  
+    <h4 class="mt-4 text-lg font-semibold">Goggle</h4>  
+    <p class="text-gray-600">₹999</p>  
+    <button class="mt-2 w-full bg-yellow-600 text-white py-2 rounded hover:bg-yellow-700">Buy</button>  
+  </div>
+   <!-- Dusre products -->  
+  <div class="bg-white p-4 rounded-lg shadow hover:shadow-lg transition">  
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7offH3WK_GiFTr2k5OfnK75lzE2u_QmCmEw&s" alt="Product 7" class="w-full h-48 object-cover rounded">  
+    <h4 class="mt-4 text-lg font-semibold">Almond Hair Oil</h4>  
+    <p class="text-gray-600">₹151</p>  
+    <button class="mt-2 w-full bg-yellow-600 text-white py-2 rounded hover:bg-yellow-700">Buy</button>  
+  </div> 
+   <!-- Dusre products -->  
+  <div class="bg-white p-4 rounded-lg shadow hover:shadow-lg transition">  
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYptibDLmzuA1G--zTO5cGrHBdCS67mquEqg&s" alt="Product 8" class="w-full h-48 object-cover rounded">  
+    <h4 class="mt-4 text-lg font-semibold">Slipper</h4>  
+    <p class="text-gray-600">₹349</p>  
+    <button class="mt-2 w-full bg-yellow-600 text-white py-2 rounded hover:bg-yellow-700">Buy</button>  
+  </div>   
+  </section>    <!-- 🟢 Footer section (neeche ka hissa) -->    <footer class="bg-gray-800 text-white py-6 text-center">  
+    <p>&copy; 2025 KASHI SHOP. All rights reserved.</p>  
+  </footer>  </body>  
+</html>
